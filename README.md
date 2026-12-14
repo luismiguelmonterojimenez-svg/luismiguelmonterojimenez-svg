@@ -1,15 +1,14 @@
 <div align="center">
 
-<!-- BANNER MINIMALISTA (Puedes cambiar este enlace por cualquier GIF o imagen oscura que subas a tu repo) -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=Luis%20Miguel%20Montero&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20Database%20Engineering%20%7C%20Software%20Eng.%20Student&descAlignY=58&descSize=15" width="100%" />
 
 ### Hi 👋, I'm Luis Miguel
 
 **Data & Database Enthusiast • Software Engineering (UFHEC)**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=E5E7EB&center=true&vCenter=true&width=435&lines=SQL+Server+%26+MySQL+Architecture;Python+Automation+%26+Data+Pipelines;Power+BI+%26+Advanced+Excel+Analytics)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=E5E7EB&center=true&vCenter=true&width=435&lines=SQL+Server+%26+MySQL+Architecture;Data+Analysis+%26+Query+Optimization;Power+BI+%26+Advanced+Excel+Analytics)](https://git.io/typing-svg)
 
-<p>Construyendo soluciones limpias en bases de datos, análisis de datos y automatización.</p>
+<p>Construyendo soluciones limpias en bases de datos y análisis de datos.</p>
 
 </div>
 
@@ -21,11 +20,10 @@
   <tr>
     <td width="65%">
       <p>Soy <b>Luis Miguel Montero</b>, estudiante de <b>Ingeniería de Software</b> en la Universidad Federico Henríquez y Carvajal (<b>UFHEC</b>), con experiencia operativa en logística internacional.</p>
-      <p>Me enfoco en el diseño de bases de datos relacionales, consultas optimizadas en <b>SQL Server</b> y <b>MySQL</b>, análisis visual con <b>Power BI</b> y <b>Excel</b>, y automatización con <b>Python</b>.</p>
+      <p>Me enfoco en el diseño de bases de datos relacionales, consultas optimizadas en <b>SQL Server</b> y <b>MySQL</b>, y análisis visual de datos con <b>Power BI</b>, <b>Excel</b> y <b>Python</b>.</p>
       <p>Mi meta es simple: transformar datos crudos en sistemas y reportes claros que funcionen de verdad.</p>
     </td>
     <td width="35%" align="center">
-      <!-- GIF minimalista dark estilo dev -->
       <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="Coding animation" />
     </td>
   </tr>
@@ -69,6 +67,14 @@
 </p>
 
 ---
+
+### 📈 Activity Graph
+
+<p>
+  <img src="https://ssr-contributions-svg.vercel.app/_/luismiguelmonterojimenez-svg?chart=3dbar&flatten=2&widget_size=large&dark=true" width="100%" alt="Contribution Graph" />
+</p>
+
+</div>
 
 ### 📈 Activity Graph
 
