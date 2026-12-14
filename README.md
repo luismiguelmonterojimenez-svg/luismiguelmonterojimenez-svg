@@ -1,37 +1,79 @@
-### ¡Hola! Soy Luis Miguel Montero 👋
+<div align="center">
 
-Estudiante de **Ingeniería de Software** en la Universidad Federico Henríquez y Carvajal (**UFHEC**), con experiencia operativa en logística internacional y atención al cliente. Actualmente enfocado en **Análisis de Datos, Ingeniería de Bases de Datos y Automatización**.
+<!-- BANNER MINIMALISTA (Puedes cambiar este enlace por cualquier GIF o imagen oscura que subas a tu repo) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=180&section=header&text=Luis%20Miguel%20Montero&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20Database%20Engineering%20%7C%20Software%20Eng.%20Student&descAlignY=58&descSize=15" width="100%" />
 
----
+### Hi 👋, I'm Luis Miguel
 
-### 🛠️ Stack Tecnológico y Herramientas
+**Data & Database Enthusiast • Software Engineering (UFHEC)**
 
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft%20excel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=E5E7EB&center=true&vCenter=true&width=435&lines=SQL+Server+%26+MySQL+Architecture;Python+Automation+%26+Data+Pipelines;Power+BI+%26+Advanced+Excel+Analytics)](https://git.io/typing-svg)
 
----
+<p>Construyendo soluciones limpias en bases de datos, análisis de datos y automatización.</p>
 
-### 📂 Proyectos y Prácticas Destacadas
-
-* **📦 Sistema de Central de Mercancía (`gestion-de-recogida-de-mercancia`):** Gestión y control de flujo de paquetes, trazabilidad y arquitectura de software.
-* **🗄️ Consultas y Modelado en SQL Server:** Scripts de creación de bases de datos relacionales, consultas avanzadas (`JOIN`, subconsultas, agregaciones) y optimización en SSMS (`LogisticaRD`).
-* **🎬 Automatización de Clips con Python:** Herramienta local desarrollada con Python, Whisper y FFmpeg para extracción de fragmentos y subtítulos automáticos. *(En desarrollo)*
+</div>
 
 ---
 
-### 📚 Formación y Certificaciones en Curso
+### 🚀 About Me
 
-* **Ingeniería de Software** — Universidad Federico Henríquez y Carvajal (UFHEC) *(2024 – 2028)*
-* **SQL Server: Nivel 1 Sentencias Principales** — Udemy
-* **Databases and SQL for Data Science with Python** — IBM / Coursera *(En curso)*
-* **Microsoft Excel (Básico a Avanzado)** — Udemy
+<table>
+  <tr>
+    <td width="65%">
+      <p>Soy <b>Luis Miguel Montero</b>, estudiante de <b>Ingeniería de Software</b> en la Universidad Federico Henríquez y Carvajal (<b>UFHEC</b>), con experiencia operativa en logística internacional.</p>
+      <p>Me enfoco en el diseño de bases de datos relacionales, consultas optimizadas en <b>SQL Server</b> y <b>MySQL</b>, análisis visual con <b>Power BI</b> y <b>Excel</b>, y automatización con <b>Python</b>.</p>
+      <p>Mi meta es simple: transformar datos crudos en sistemas y reportes claros que funcionen de verdad.</p>
+    </td>
+    <td width="35%" align="center">
+      <!-- GIF minimalista dark estilo dev -->
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="220" alt="Coding animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📫 Contacto
+<div align="center">
 
-* 📍 **Ubicación:** Santo Domingo, República Dominicana
+### 🤝 Connect
+
+<p>
+  <a href="mailto:luismiguelmonterojimenez@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="42" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/luismiguelmonterojimenez-svg">
+    <img src="https://skillicons.dev/icons?i=github" height="42" />
+  </a>
+</p>
+
+---
+
+### 💻 Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,python,git,github,vscode,figma&perline=6" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-161B22?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" />
+  <img src="https://img.shields.io/badge/Power%20BI-161B22?style=for-the-badge&logo=powerbi&logoColor=F2C811" />
+  <img src="https://img.shields.io/badge/Excel-161B22?style=for-the-badge&logo=microsoftexcel&logoColor=217346" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=luismiguelmonterojimenez-svg&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
+</p>
+
+---
+
+### 📈 Activity Graph
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luismiguelmonterojimenez-svg&bg_color=0d1117&color=8b949e&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</p>
+
+</div>
